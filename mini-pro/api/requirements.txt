@@ -1,0 +1,23 @@
+# --- Web Framework ---
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+
+# --- AI / LLM ---
+openai
+langchain
+langchain-community
+faiss-cpu
+
+# --- Utilities ---
+requests
+python-dotenv
+ffmpeg-python
+yt-dlp
+pydantic
+typing-extensions
+tiktoken==0.6.0
+
+mangum
+mcp

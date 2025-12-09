@@ -1,0 +1,75 @@
+# ---------------------
+# 1) Python 캐시 & 가상환경
+# ---------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*.so
+
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+
+# ---------------------
+# 2) AWS SDK 수동 설치 폴더 (가장 중요!)
+# ---------------------
+aws/dist/
+aws/install/
+
+# ---------------------
+# 3) Node 관련 (혹시 프론트 포함될 경우 대비)
+# ---------------------
+node_modules/
+npm-debug.log
+yarn-debug.log
+pnpm-debug.log
+.babel_cache/
+.parcel-cache/
+.next/
+build/
+dist/
+
+# ---------------------
+# 4) Git, IDE, 시스템 파일
+# ---------------------
+.git
+.gitignore
+.gitattributes
+.idea/
+.vscode/
+.DS_Store
+
+# ---------------------
+# 5) 로그 & 임시 데이터
+# ---------------------
+*.log
+*.tmp
+*.swp
+*.swo
+*.sqlite
+*.db
+.cache/
+tmp/
+temp/
+
+# ---------------------
+# 6) 환경 변수
+# ---------------------
+.env
+.env.*
+!.env.example   # (예시 파일은 허용)
+
+# ---------------------
+# 7) 기타 불필요한 파일
+# ---------------------
+*.bak
+*.orig
+*.old
+*.zip
+*.tar
+*.tar.gz
+*.rar
